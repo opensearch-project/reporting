@@ -398,7 +398,7 @@ listDestination()
 
 ```
 # modify an existing destination
-updateDestination(destination_id, updated paramter values)
+updateDestination(destination_id, updated parameter values)
 ```
 
 
